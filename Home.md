@@ -6,6 +6,7 @@ Welcome to the IB2d wiki!
 DEADLINES:
 
 Sunday, November 6: 
+
 1. Understand code/implement two cylinder simulation 
 
 2. Finish intro for "background" 
