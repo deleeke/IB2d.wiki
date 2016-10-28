@@ -7,7 +7,9 @@ DEADLINES:
 
 Sunday, November 6: 
 1. Understand code/implement two cylinder simulation 
+
 2. Finish intro for "background" 
+
 3. Delegate different scenario tasks for everyone
 
 Wednesday, November 16: Finish draft
