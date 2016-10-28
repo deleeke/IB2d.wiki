@@ -1,7 +1,7 @@
 Welcome to the IB2d wiki!
 
-1) There this a cylinder thingy in the channellmajig
-2) It wiggles around
+1. There this a cylinder thingy in the channellmajig
+2. It wiggles around
 
 
 DEADLINES:
