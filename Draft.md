@@ -17,10 +17,14 @@ After defining our space, we can discuss how the different structures are constr
 
 
 Now that we are familiar with all of the columns within our file, we can change a few things within our geometry to see what happens in our simulation.
-1.  First, we can work to create multiple cylinders.  Based on how many cyclinders are there, we can:
-a. Change our Reynold's Number. 
 
+First, we can work to create multiple cylinders.  Based on how many cyclinders are there, we can:
+1. Change our Reynold's Number.  To simulate what a high v. low Reynold's Number looks like, we can change the "mu" value from input2D.  
+**Note that we will have to choose an appropriate number or else we might get some array like "Index out of array", so we will have to scale appropriately.
 
+2. Edit the code so that our cylinder is fixed.  We can do thsi by changing all of our springs/beams/dsprings into target points and compare the simulations.
+
+3.  We can edit to change the strength of our damping springs from our .dspring file, namely our third and fifth columns (stiffness and damping numbers).  
 
 
 ==========================================================================================================================
