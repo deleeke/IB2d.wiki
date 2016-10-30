@@ -6,7 +6,7 @@ After defining our space, we can discuss how the different structures are constr
 
 1. .vertex: These are our stationary/static points that represent all the possible Lagrangian/boundary points (the points of the cylinder, channel, etc) that we can work with within our domain.  The file itself tells us how many vertex points exist (1194, line 1) and the columns tell us the x and y coordinates respectively.  For instance, line 2 gives (x=4.9999999999, y=4.000000000002) as our coordinate points of our first vertex point.  Each point is also given a certain ID number (1 to 1194). 
 
-2. .target: After we have defined our entire domain space of stationary points, we can define which points are our stationary target points, or points of the channel wall.  For some reason after the number of points representing the channel wall are given (968), it just numbers 1 to 968 with 2.5e7 on the second column??? 
+2. .target: After we have defined our entire domain space of stationary points, we can define which points are our stationary target points, or points of the channel wall.  We have our 968 channel points, each with its own "ID number."  Then, we are given a column of "spring stiffness" points.  This is given to describe how our points are "precisely rigid" in that as fluid flows through the channel, there is some movement away from the initial stationary point, but because they are tethered together, it will always move back to that point.
 
 3. .spring: Now that we have defined all of our possible boundary points and the channel points, we can define the relationships between these points that create our model (where the springs are, etc).  Springs, in our model, will connect each of the points in our cylinder AS WELL as points across from our cylinder to maintain a stiff, rigid circlular shape for our cylinder.  In our spring file, we note that there are 339 springs.  The next two columns represent the "ID points" that were first defined in our .vertex file that are connected by a spring.  The third column is our spring's stiffness (In physics, defined by "k" from F=-kx, but in our input file it is 2E7) and the last column is the resting length of our spring.  Again, this goes back to why we are using springs in the first place.  Springs have the characteristic that they oscillate back and forth, but there is a certain position that they want to always return to, which is what the resting length is representative of (F=-k(x-xrl)).  
 
@@ -16,7 +16,9 @@ After defining our space, we can discuss how the different structures are constr
 **Also note that we need to have superior book keeping so that we don't lose sight of which points are our points on the circle, and which points are on our channel (e.g. How do we really know that the id numbers of 944 and 23 are referring to two points in our circle and not just some random channel point).
 
 
-
+Now that we are familiar with all of the columns within our file, we can change a few things within our geometry to see what happens in our simulation.
+1.  First, we can work to create multiple cylinders.  Based on how many cyclinders are there, we can:
+a. Change our Reynold's Number. 
 
 
 
