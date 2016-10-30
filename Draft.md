@@ -19,6 +19,7 @@ After defining our space, we can discuss how the different structures are constr
 Now that we are familiar with all of the columns within our file, we can change a few things within our geometry to see what happens in our simulation.
 
 First, we can work to create multiple cylinders.  Based on how many cyclinders are there, we can:
+
 1. Change our Reynold's Number.  To simulate what a high v. low Reynold's Number looks like, we can change the "mu" value from input2D.  
 **Note that we will have to choose an appropriate number or else we might get some array like "Index out of array", so we will have to scale appropriately.
 
