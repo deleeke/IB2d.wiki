@@ -28,6 +28,12 @@ First, we can work to create multiple cylinders.  Based on how many cyclinders a
 3.  We can edit to change the strength of our damping springs from our .dspring file, namely our third and fifth columns (stiffness and damping numbers).  
 
 
+How to Use VisIT:
+1.  LagPtsConnect (Beams and springs)--> mesh
+2.  LagPts (Vertex file: Channel and cylinder boundary) --> mesh
+Lagrangian Points --> Mesh
+3.  U* (U with x and y components gives the vector) --> Vector U
+
 ==========================================================================================================================
 Intro here
 
