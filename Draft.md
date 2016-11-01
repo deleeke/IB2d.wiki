@@ -1,4 +1,3 @@
-
 To Do:
 1. Change our Reynold's Number.  To simulate what a high v. low Reynold's Number looks like, we can change the "mu" value from input2D.  
 **Note that we will have to choose an appropriate number or else we might get some error like "Index out of array", so we will have to scale appropriately.
@@ -15,6 +14,9 @@ Lagrangian Points --> Mesh
 
 ==========================================================================================================================
 Introduction
+
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2728241/pdf/nihms-129523.pdf
+https://arxiv.org/pdf/1610.07944v1.pdf
 
 We created a second lagragian cylinder. It is represented by vertices connected by stiff springs and beams. It is tethered to the walls of the channel by damped springs. This allows for the osillation. 
 
