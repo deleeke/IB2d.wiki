@@ -40,22 +40,21 @@ Now that we are familiar with all of the columns within our file, we can change 
 
 After we have created two cylinders, we can create four different situations:
 
-1. Two cylinders with normal radius (r/6) same distance, d apart 
-[Double_VIV_Cylinder_Damped_springs_256]
+1. [elijah]"Double Regular":Two cylinders with normal radius (r/6) same distance, d apart 
 
-2. Two cylinders with smaller radius (r/8) with same distance, d apart
+2. [jessica]"Small Double":Two cylinders with smaller radius (r/8) with same distance, d apart
 
-3. Two cylinders with normal radius (r/6), with bigger distance apart, 2*d apart
+3. [maria]"Wide Spaced Regular": Two cylinders with normal radius (r/6), with bigger distance apart, 2*d apart
 
-4. Two fixed cylinders (Don't read in damped spring info from input file and copy "Channel Flow" file)
+4. [molly]"Fixed Double":Two fixed cylinders (Don't read in damped spring info from input file and copy "Channel Flow" file)
 
 For each of our situations, we can:
 
-1. High viscosity (Lower Reynold's Number): change mu from .0001 to .1 
+1. High viscosity (Lower Reynold's Number): change mu from .001 to .01
 
-2. Low viscosity- (Higher Reynold's Number): change mu from .0001 to .000001 
+2. Low viscosity- (Higher Reynold's Number): change mu from .001 to .0001 
 
-3. Modify stiffness of damp spring (k=....)
+3. Modify stiffness of damp spring (k=....) with a normal velocity (mu=.001)
 
 
 Conclude
