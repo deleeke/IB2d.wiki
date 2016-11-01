@@ -39,7 +39,8 @@ Now that we are familiar with all of the columns within our file, we can change 
 
 After we have created two cylinders, we can create four different situations:
 
-1. Two cylinders with normal radius (r/6) same distance, d apart
+1. Two cylinders with normal radius (r/6) same distance, d apart 
+[Double_VIV_Cylinder_Damped_springs_256]
 
 2. Two cylinders with smaller radius (r/8) with same distance, d apart
 
@@ -55,7 +56,5 @@ For each of our situations, we can:
 
 3. Modify stiffness of damp spring (k=....)
 
-Add paper stuff
-* compare to the literature ???? 
 
 Conclude
