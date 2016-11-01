@@ -1,3 +1,28 @@
+
+To Do:
+First, we can work to create multiple cylinders.  Based on how many cyclinders are there, we can:
+
+1. Change our Reynold's Number.  To simulate what a high v. low Reynold's Number looks like, we can change the "mu" value from input2D.  
+**Note that we will have to choose an appropriate number or else we might get some error like "Index out of array", so we will have to scale appropriately.
+
+2. Edit the code so that our cylinder is fixed.  We can do thsi by changing all of our springs/beams/dsprings into target points and compare the simulations.
+
+3.  We can edit to change the strength of our damping springs from our .dspring file, namely our third and fifth columns (stiffness and damping numbers).  
+
+
+How to Use VisIT:
+1.  LagPtsConnect (Beams and springs)--> mesh
+2.  LagPts (Vertex file: Channel and cylinder boundary) --> mesh
+Lagrangian Points --> Mesh
+3.  U* (U with x and y components gives the vector) --> Vector U
+
+==========================================================================================================================
+Introduction
+
+We created a second lagragian cylinder. It is represented by vertices connected by stiff springs and beams. It is tethered to the walls of the channel by damped springs. This allows for the osillation. 
+
+Methods
+
 We will be trying to model how a fluid flows through a cylinder in a channel.  To model such a cylinder that can react to the environment, we will be using the concept of springs within our model in the capacity of beams, damp springs, etc.  
 
 But before we define the structures within our model, we have to clearly define the space we will be working with and discretize it (as we have done for the heat equation and random walks, etc).  Take a look in our "VIV_Cylinder_Geometry" file.  First, we begin by breaking up our domain space by defining our Lx and Ly, which represent the length of our domain space that has been "scaled down" to 1.  Of this entire domain space, we can define some Nx, Ny, which break up our domain into a 128 by 128 grid.  Lx/Nx then represents the length of the equally divided x domain over our Nx (128) spaces, or dx.  While this is a pretty fine discretization of our space, we are actually creating an even finer space by defining ds=1/2*dx.  This finer mesh ensures that no fluid will "leak through".  Another way to think about this is that each fluid grid has two structure points.      
@@ -18,6 +43,7 @@ After defining our space, we can discuss how the different structures are constr
 
 Now that we are familiar with all of the columns within our file, we can change a few things within our geometry to see what happens in our simulation.
 
+Own parts
 First, we can work to create multiple cylinders.  Based on how many cyclinders are there, we can:
 
 1. Change our Reynold's Number.  To simulate what a high v. low Reynold's Number looks like, we can change the "mu" value from input2D.  
@@ -27,19 +53,6 @@ First, we can work to create multiple cylinders.  Based on how many cyclinders a
 
 3.  We can edit to change the strength of our damping springs from our .dspring file, namely our third and fifth columns (stiffness and damping numbers).  
 
-
-How to Use VisIT:
-1.  LagPtsConnect (Beams and springs)--> mesh
-2.  LagPts (Vertex file: Channel and cylinder boundary) --> mesh
-Lagrangian Points --> Mesh
-3.  U* (U with x and y components gives the vector) --> Vector U
-
-==========================================================================================================================
-Intro here
-
-We created a second lagragian cylinder. It is represented by vertices connected by stiff springs and beams. It is tethered to the walls of the channel by damped springs. This allows for the osillation. 
-
-Own parts
 (each do a scenario and write about it)
 * Two identical cylinders
 * Two identical cyliders, one with stiffer tethers
