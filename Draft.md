@@ -7,6 +7,8 @@ Lagrangian Points --> Mesh
 
 3.  U* (U with x and y components gives the vector) --> Vector U
 
+4. U* (Vector U) --> Pseudo color
+
 ==========================================================================================================================
 Introduction
 
@@ -54,7 +56,7 @@ For each of our situations, we can:
 
 2. Low viscosity- (Higher Reynold's Number): change mu from .001 to .0001 
 
-3. Modify stiffness of damp spring (k=....) with a normal velocity (mu=.001)
+3. Modify stiffness of damp spring (k=2e6) with a normal velocity (mu=.001)
 
 
 Conclude
