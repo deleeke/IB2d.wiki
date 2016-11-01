@@ -49,9 +49,9 @@ After we have created two cylinders, we can create four different situations:
 
 For each of our situations, we can:
 
-1. Modify a low Reynold's number (Change mu from .0001 to ...)
+1. High viscosity (Lower Reynold's Number): change mu from .0001 to .1 
 
-2. Modify a high Reynold's number (Change mu from .0001 to ...)
+2. Low viscosity- (Higher Reynold's Number): change mu from .0001 to .000001 
 
 3. Modify stiffness of damp spring (k=....)
 
