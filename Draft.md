@@ -47,6 +47,7 @@ After we have created two cylinders, we can create four different situations:
 2. [jessica]"Small Double":Two cylinders with smaller radius (r/8) with same distance, d apart
 
 3. [maria]"Wide Spaced Regular": Two cylinders with normal radius (r/6), with bigger distance apart, 2*d apart
+--> Change x1_0=0.3 to 0.1
 
 4. [molly]"Fixed Double":Two fixed cylinders (Don't read in damped spring info from input file and copy "Channel Flow" file)
 
