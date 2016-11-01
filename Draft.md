@@ -1,4 +1,5 @@
 How to Use VisIT:
+
 1.  LagPtsConnect (Beams and springs)--> mesh
 
 2.  LagPts (Vertex file: Channel and cylinder boundary) --> mesh
