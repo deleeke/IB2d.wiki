@@ -1,15 +1,9 @@
-To Do:
-1. Change our Reynold's Number.  To simulate what a high v. low Reynold's Number looks like, we can change the "mu" value from input2D.  
-**Note that we will have to choose an appropriate number or else we might get some error like "Index out of array", so we will have to scale appropriately.
-
-2. Edit the code so that our cylinder is fixed.  We can do thsi by changing all of our springs/beams/dsprings into target points and compare the simulations.
-
-3.  We can edit to change the strength of our damping springs from our .dspring file, namely our third and fifth columns (stiffness and damping numbers).  
-
 How to Use VisIT:
 1.  LagPtsConnect (Beams and springs)--> mesh
+
 2.  LagPts (Vertex file: Channel and cylinder boundary) --> mesh
 Lagrangian Points --> Mesh
+
 3.  U* (U with x and y components gives the vector) --> Vector U
 
 ==========================================================================================================================
@@ -43,20 +37,23 @@ Manipulations
 
 Now that we are familiar with all of the columns within our file, we can change a few things within our geometry to see what happens in our simulation.
 
-First, we can work to create multiple cylinders.  Based on how many cyclinders are there, we can:
+After we have created two cylinders, we can create four different situations:
 
-1. Change our Reynold's Number.  To simulate what a high v. low Reynold's Number looks like, we can change the "mu" value from input2D.  
-**Note that we will have to choose an appropriate number or else we might get some error like "Index out of array", so we will have to scale appropriately.
+1. Two cylinders with normal radius (r/6) same distance, d apart
 
-2. Edit the code so that our cylinder is fixed.  We can do thsi by changing all of our springs/beams/dsprings into target points and compare the simulations.
+2. Two cylinders with smaller radius (r/8) with same distance, d apart
 
-3.  We can edit to change the strength of our damping springs from our .dspring file, namely our third and fifth columns (stiffness and damping numbers).  
+3. Two cylinders with normal radius (r/6), with bigger distance apart, 2*d apart
 
-(each do a scenario and write about it)
-* Two identical cylinders
-* Two identical cyliders, one with stiffer tethers
-* Two identical cylinders with differnent viscosity than original
-* Two smaller cylinders
+4. Two fixed cylinders (Don't read in damped spring info from input file and copy "Channel Flow" file)
+
+For each of our situations, we can:
+
+1. Modify a low Reynold's number (Change mu from .0001 to ...)
+
+2. Modify a high Reynold's number (Change mu from .0001 to ...)
+
+3. Modify stiffness of damp spring (k=....)
 
 Add paper stuff
 * compare to the literature ???? 
