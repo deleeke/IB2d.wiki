@@ -1,14 +1,11 @@
 
 To Do:
-First, we can work to create multiple cylinders.  Based on how many cyclinders are there, we can:
-
 1. Change our Reynold's Number.  To simulate what a high v. low Reynold's Number looks like, we can change the "mu" value from input2D.  
 **Note that we will have to choose an appropriate number or else we might get some error like "Index out of array", so we will have to scale appropriately.
 
 2. Edit the code so that our cylinder is fixed.  We can do thsi by changing all of our springs/beams/dsprings into target points and compare the simulations.
 
 3.  We can edit to change the strength of our damping springs from our .dspring file, namely our third and fifth columns (stiffness and damping numbers).  
-
 
 How to Use VisIT:
 1.  LagPtsConnect (Beams and springs)--> mesh
@@ -40,10 +37,10 @@ After defining our space, we can discuss how the different structures are constr
 5.  .dspring:  Lastly, we have a damp spring, which is tethered from some point on our cylinder to a point on the channel wall to keep our cylinder in place.  The file itself, once again, tells us there are two such springs.  The first spring connects ID 969 to 620 (presumably one is the tether point and the other represents the point in our channel wall represented by column 1 and 2).  We are also given the stiffness, k (2.E4), our resting length (6.666E-2), and our damping force (5).      
 **Also note that we need to have superior book keeping so that we don't lose sight of which points are our points on the circle, and which points are on our channel (e.g. How do we really know that the id numbers of 944 and 23 are referring to two points in our circle and not just some random channel point).
 
+Manipulations
 
 Now that we are familiar with all of the columns within our file, we can change a few things within our geometry to see what happens in our simulation.
 
-Own parts
 First, we can work to create multiple cylinders.  Based on how many cyclinders are there, we can:
 
 1. Change our Reynold's Number.  To simulate what a high v. low Reynold's Number looks like, we can change the "mu" value from input2D.  
@@ -60,6 +57,6 @@ First, we can work to create multiple cylinders.  Based on how many cyclinders a
 * Two smaller cylinders
 
 Add paper stuff
-* compare to the literature
+* compare to the literature ???? 
 
 Conclude
