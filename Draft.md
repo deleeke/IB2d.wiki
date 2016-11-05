@@ -15,6 +15,8 @@ Introduction
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2728241/pdf/nihms-129523.pdf
 https://arxiv.org/pdf/1610.07944v1.pdf
 
+Explain L/D
+
 We created a second lagragian cylinder. It is represented by vertices connected by stiff springs and beams. It is tethered to the walls of the channel by damped springs. This allows for the osillation. 
 
 Methods
@@ -42,12 +44,11 @@ Now that we are familiar with all of the columns within our file, we can change 
 
 After we have created two cylinders, we can create four different situations:
 
-1. [elijah]"Double Regular":Two cylinders with normal radius (r/6) same distance, d apart 
+1. [maria]"Lower LD": L/D=1.5; "Higher LD": L/D=4
 
-2. [jessica]"Small Double":Two cylinders with smaller radius (r/8) with same distance, d apart
+2. [elijah]"Double Regular":Two cylinders with normal radius (r/6) same distance, d apart 
 
-3. [maria]"Wide Spaced Regular": Two cylinders with normal radius (r/6), with bigger distance apart, 2*d apart
---> Change x1_0=0.3 to 0.1
+3. [jessica]"Small Double":Two cylinders with smaller radius (r/8) with same distance, d apart
 
 4. [molly]"Fixed Double":Two fixed cylinders (Don't read in damped spring info from input file and copy "Channel Flow" file)
 
